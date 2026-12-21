@@ -1,0 +1,13 @@
+// Crie cada medida individualmente na tabela Vendas.
+
+Faturamento = SUM(Vendas[Faturamento])
+
+Custo Total = SUM(Vendas[Custo])
+
+Lucro Bruto = [Faturamento] - [Custo Total]
+
+Margem Bruta % = DIVIDE([Lucro Bruto], [Faturamento])
+
+Pedidos = DISTINCTCOUNT(Vendas[ID_Pedido])
+
+Ticket Medio = DIVIDE([Faturamento], [Pedidos])

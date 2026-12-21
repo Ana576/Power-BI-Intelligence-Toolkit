@@ -1,60 +1,40 @@
-# Power BI Intelligence Toolkit
+![ANA RODRIGUES / DATA LAB — Power BI Intelligence Toolkit. Da origem dos dados à decisão.](./assets/toolkit/hero.svg)
 
-![Power BI Intelligence Toolkit — Ana Rodrigues. Demonstração de indicadores de vendas de 2025 e 2026.](./toolkit-hero.svg)
+**Um laboratório de Business Intelligence construído para ser explorado, reproduzido e reutilizado.**
 
-**Uma biblioteca prática para transformar dados em inteligência de decisão.**
+Ana Vitória Rodrigues · Microsoft Certified: Power BI Data Analyst Associate (PL-300) · Salvador, Bahia.
 
-Desenvolvida por Ana Vitória Rodrigues, Microsoft Certified: Power BI Data Analyst Associate (PL-300). O projeto reúne soluções reutilizáveis de Business Intelligence, análise de dados e engenharia de dados, com exemplos reproduzíveis e documentação em português.
+## Explore a jornada
 
-## Explore o toolkit
+Selecione uma etapa para acessar o conteúdo, os códigos e as instruções. Você pode seguir a sequência ou ir diretamente ao módulo de seu interesse.
 
-| Módulo | Recursos |
-|---|---|
-| [**DAX Comercial**](./dax/indicadores-comerciais.md) | Faturamento, custos, lucro, margem, pedidos e ticket médio |
-| [**Inteligência Temporal**](./dax/inteligencia-temporal.md) | Calendário, YTD, MTD, YoY, janela móvel e média móvel |
-| [**Power Query — base demonstrativa**](./power-query/base-vendas-demo.pq) | Dados sintéticos em linguagem M para reproduzir os exemplos |
+[![01 — Data Engineering: extrair, qualificar e integrar](./assets/toolkit/01-engineering.svg)](./lab/01-data-engineering.md)
 
-## Reproduza a análise
+[![02 — Semantic Model: organizar relações e contexto](./assets/toolkit/02-model.svg)](./lab/02-semantic-model.md)
 
-1. Abra o Power BI Desktop e crie uma consulta em branco no Power Query.
-2. Insira o [código M da base demonstrativa](./power-query/base-vendas-demo.pq) no Editor Avançado e nomeie a consulta `Vendas`.
-3. Crie as [medidas comerciais](./dax/indicadores-comerciais.md).
-4. Crie a tabela calendário, marque-a como tabela de datas e relacione `Calendario[Date]` a `Vendas[Data_Venda]`.
-5. Implemente as [medidas temporais](./dax/inteligencia-temporal.md) e compare os resultados com os valores esperados abaixo.
+[![03 — DAX Intelligence: transformar regras em indicadores](./assets/toolkit/03-dax.svg)](./lab/03-dax-intelligence.md)
+
+[![04 — Decision Intelligence: interpretar os indicadores](./assets/toolkit/04-decision.svg)](./lab/04-decision-intelligence.md)
+
+## Experimente o laboratório
+
+**Cenário:** uma empresa fictícia precisa entender a evolução de suas vendas de janeiro a fevereiro de 2025 e de 2026.
+
+![Painel demonstrativo: faturamento R$ 5.100, lucro bruto R$ 2.000, margem 39,22%, crescimento de 21,74% no período comparável.](./assets/toolkit/decision-dashboard.svg)
+
+[**Reproduzir no Power BI, do zero →**](./lab/README.md) · [Conferir a base sintética](./lab/dados/vendas-brutas.csv) · [Ver os resultados esperados](./lab/04-decision-intelligence.md)
 
 > [!NOTE]
-> Os dados são fictícios. As medidas foram documentadas e os resultados esperados foram calculados a partir da base; a validação no Power BI Desktop ainda está pendente. Não há dados empresariais ou pessoais neste exemplo.
+> O painel representa um exercício com dados sintéticos. Os valores foram recalculados a partir do CSV com Python. Os códigos M e DAX foram preparados para reprodução, mas ainda não foram executados no Power BI Desktop. O SVG não é um relatório Power BI conectado a dados.
 
-## Resultados esperados
+## Sobre a biblioteca
 
-| Indicador | Resultado |
-|---|---:|
-| Faturamento total | R$ 5.100 |
-| Custo total | R$ 3.100 |
-| Lucro bruto | R$ 2.000 |
-| Margem bruta | 39,22% |
-| Pedidos distintos | 6 |
-| Ticket médio | R$ 850 |
-| Faturamento de 2025 | R$ 2.300 |
-| Faturamento de 2026 | R$ 2.800 |
-| Crescimento anual (2026 vs. 2025) | 21,74% |
+O laboratório em `lab/` é um exercício autônomo. Os módulos anteriormente publicados nas pastas `dax/` e `power-query/` continuam disponíveis na árvore do repositório quando este pacote é adicionado ao projeto existente.
 
-## Em desenvolvimento
+## Sobre o projeto
 
-- [x] DAX comercial e inteligência temporal
-- [x] Base demonstrativa em Power Query
-- [ ] Validação no Power BI Desktop
-- [ ] Engenharia de dados e integração de APIs
-- [ ] Modelagem dimensional
-- [ ] Biblioteca Deneb / Vega-Lite
-- [ ] Exemplos de dashboards executivos
+Tecnologia e inteligência aplicadas à tomada de decisão: a proposta é compartilhar padrões de transformação, modelagem dimensional, DAX e storytelling com dados, com rastreabilidade dos cálculos e exemplos reproduzíveis.
 
-## Sobre a autora
+**Sugestões, correções e novas ideias?** Use a aba Issues deste repositório. Se o conteúdo for útil para o seu trabalho, considere deixar uma estrela.
 
-**Ana Vitória Rodrigues** · Business Intelligence & Decision Intelligence · Salvador, Bahia, Brasil
-
-Microsoft Certified: Power BI Data Analyst Associate (PL-300).
-
-[LinkedIn](https://www.linkedin.com/in/anarodriguespbi/) · [GitHub](https://github.com/Ana576)
-
-Se o toolkit ajudou no seu trabalho, considere deixar uma estrela no repositório. Sugestões e relatos de erros são bem-vindos nas Issues.
+[Ana Rodrigues no GitHub](https://github.com/Ana576) · [LinkedIn](https://www.linkedin.com/in/anarodriguespbi/)

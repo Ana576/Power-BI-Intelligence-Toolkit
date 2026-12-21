@@ -1,0 +1,20 @@
+// Crie cada medida individualmente.
+// Requer DimCalendario[Data] marcada como tabela de datas e relacionada à fato.
+
+Faturamento AA =
+    CALCULATE(
+        [Faturamento],
+        SAMEPERIODLASTYEAR(DimCalendario[Data])
+    )
+
+Crescimento YoY % =
+    DIVIDE(
+        [Faturamento] - [Faturamento AA],
+        [Faturamento AA]
+    )
+
+Faturamento YTD =
+    TOTALYTD([Faturamento], DimCalendario[Data])
+
+Faturamento MTD =
+    TOTALMTD([Faturamento], DimCalendario[Data])

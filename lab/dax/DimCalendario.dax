@@ -1,0 +1,18 @@
+DimCalendario =
+VAR DataMin = MIN(Vendas[Data_Venda])
+VAR DataMax = MAX(Vendas[Data_Venda])
+VAR Datas =
+    SELECTCOLUMNS(
+        CALENDAR(DATE(YEAR(DataMin), 1, 1), DATE(YEAR(DataMax), 12, 31)),
+        "Data", [Date]
+    )
+RETURN
+    ADDCOLUMNS(
+        Datas,
+        "Ano", YEAR([Data]),
+        "Mes_Num", MONTH([Data]),
+        "Mes", FORMAT([Data], "mmm", "pt-BR"),
+        "AnoMes", FORMAT([Data], "yyyy-MM"),
+        "AnoMes_Ordem", YEAR([Data]) * 100 + MONTH([Data]),
+        "Trimestre", "T" & QUARTER([Data])
+    )
