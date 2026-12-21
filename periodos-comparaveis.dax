@@ -1,0 +1,26 @@
+// Medidas de comparação para a página cujo título indica jan–fev de 2026 vs. 2025.
+// Criar uma medida por vez na tabela Medidas.
+// Filtros de calendário são substituídos pelo período fixo; filtros de dimensão
+// como produto e canal permanecem no contexto. Não usar para comparação dinâmica.
+
+Faturamento Jan-Fev 2025 =
+CALCULATE(
+    [Faturamento],
+    REMOVEFILTERS(DimCalendario),
+    DimCalendario[Ano] = 2025,
+    DimCalendario[Mes_Num] IN {1, 2}
+)
+
+Faturamento Jan-Fev 2026 =
+CALCULATE(
+    [Faturamento],
+    REMOVEFILTERS(DimCalendario),
+    DimCalendario[Ano] = 2026,
+    DimCalendario[Mes_Num] IN {1, 2}
+)
+
+Crescimento Jan-Fev % =
+DIVIDE(
+    [Faturamento Jan-Fev 2026] - [Faturamento Jan-Fev 2025],
+    [Faturamento Jan-Fev 2025]
+)

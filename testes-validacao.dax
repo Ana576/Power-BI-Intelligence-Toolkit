@@ -1,0 +1,37 @@
+// Executar os blocos separadamente na exibição de consulta DAX.
+// Resultados de referência estão registrados em lab/validacao.md.
+
+// Bloco A — indicadores comerciais sem filtros.
+// Consulta executada durante a validação no Power BI Desktop.
+EVALUATE
+ROW(
+    "Faturamento", [Faturamento],
+    "Custo", [Custo Total],
+    "Lucro Bruto", [Lucro Bruto],
+    "Margem %", [Margem Bruta %],
+    "Pedidos", [Pedidos],
+    "Ticket Medio", [Ticket Medio]
+)
+
+// Bloco B — comparação fixa. Consulta de regressão proposta.
+EVALUATE
+ROW(
+    "Receita 2025", [Faturamento Jan-Fev 2025],
+    "Receita 2026", [Faturamento Jan-Fev 2026],
+    "Crescimento %", ROUND([Crescimento Jan-Fev %] * 100, 2)
+)
+
+// Bloco C — contexto de filtro. Consulta de regressão proposta.
+EVALUATE
+CALCULATETABLE(
+    ROW(
+        "Faturamento", [Faturamento],
+        "Custo", [Custo Total],
+        "Lucro Bruto", [Lucro Bruto],
+        "Margem %", ROUND([Margem Bruta %] * 100, 2),
+        "Pedidos", [Pedidos],
+        "Ticket Medio", [Ticket Medio],
+        "Crescimento %", ROUND([Crescimento Jan-Fev %] * 100, 2)
+    ),
+    DimCanal[Canal] = "Online"
+)
