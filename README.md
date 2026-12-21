@@ -1,5 +1,6 @@
 ![ANA RODRIGUES / DATA LAB — Power BI Intelligence Toolkit. Da origem dos dados à decisão.](./assets/toolkit/hero.svg)
-[![Explore o laboratório](https://img.shields.io/badge/EXPLORAR_LABORATÓRIO-Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)](https://app.powerbi.com/view?r=eyJrIjoiNWNjNzE0YmUtMDQyMy00YzBhLTgyMzAtY2I1ODBkNjU2YTk2IiwidCI6Ijk0YjVlZDk2LTA3NWItNDkxYi1iYTYyLWVjODMyMTQzY2Y0MiJ9)
+
+[![Explore o laboratório](https://img.shields.io/badge/EXPLORAR_LABORATORIO-Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)](https://app.powerbi.com/view?r=eyJrIjoiNWNjNzE0YmUtMDQyMy00YzBhLTgyMzAtY2I1ODBkNjU2YTk2IiwidCI6Ijk0YjVlZDk2LTA3NWItNDkxYi1iYTYyLWVjODMyMTQzY2Y0MiJ9)
 
 **Um laboratório de Business Intelligence construído para ser explorado, reproduzido e reutilizado.**
 
@@ -23,14 +24,30 @@ Selecione uma etapa para acessar o conteúdo, os códigos e as instruções. Voc
 
 ![Painel demonstrativo: faturamento R$ 5.100, lucro bruto R$ 2.000, margem 39,22%, crescimento de 21,74% no período comparável.](./assets/toolkit/decision-dashboard.svg)
 
-[**Reproduzir no Power BI, do zero →**](./lab/README.md) · [Conferir a base sintética](./lab/dados/vendas-brutas.csv) · [Ver os resultados esperados](./lab/04-decision-intelligence.md)
+[**Acessar o relatório interativo →**](https://app.powerbi.com/view?r=eyJrIjoiNWNjNzE0YmUtMDQyMy00YzBhLTgyMzAtY2I1ODBkNjU2YTk2IiwidCI6Ijk0YjVlZDk2LTA3NWItNDkxYi1iYTYyLWVjODMyMTQzY2Y0MiJ9)
+
+[Reproduzir no Power BI, do zero](./lab/README.md) · [Conferir a base sintética](./lab/dados/vendas-brutas.csv) · [Ver os resultados esperados](./lab/04-decision-intelligence.md)
 
 > [!NOTE]
-> O painel representa um exercício com dados sintéticos. Os valores foram recalculados a partir do CSV com Python. Os códigos M e DAX foram preparados para reprodução, mas ainda não foram executados no Power BI Desktop. O SVG não é um relatório Power BI conectado a dados.
+> Laboratório executado no Power BI Desktop, com dados sintéticos.
+> As medidas comerciais e temporais foram conferidas com os resultados de referência da base CSV. A ilustração acima é estática; a versão funcional está disponível no link do relatório interativo.
+
+## Validação técnica
+
+- [x] Transformação de dados em Power Query
+- [x] Remoção de duplicatas
+- [x] Modelagem dimensional
+- [x] Execução das medidas DAX
+- [x] Conferência dos indicadores comerciais
+- [x] Validação da inteligência temporal
+- [x] Construção do dashboard funcional
+- [x] Publicação do relatório no Power BI
+
+A validação corresponde ao cenário demonstrativo com seis pedidos válidos. Testes de escala, performance e governança fazem parte das próximas evoluções do projeto.
 
 ## Sobre a biblioteca
 
-O laboratório em `lab/` é um exercício autônomo. Os módulos anteriormente publicados nas pastas `dax/` e `power-query/` continuam disponíveis na árvore do repositório quando este pacote é adicionado ao projeto existente.
+O laboratório em `lab/` é um exercício autônomo. As bibliotecas de medidas DAX e consultas Power Query também estão disponíveis nas respectivas pastas do repositório.
 
 ## Sobre o projeto
 
