@@ -1,4 +1,5 @@
 ![ANA RODRIGUES / DATA LAB — Power BI Intelligence Toolkit. Da origem dos dados à decisão.](./assets/toolkit/hero.svg)
+[![Explore o laboratório](https://img.shields.io/badge/EXPLORAR_LABORATÓRIO-Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)](https://app.powerbi.com/view?r=eyJrIjoiNWNjNzE0YmUtMDQyMy00YzBhLTgyMzAtY2I1ODBkNjU2YTk2IiwidCI6Ijk0YjVlZDk2LTA3NWItNDkxYi1iYTYyLWVjODMyMTQzY2Y0MiJ9)
 
 **Um laboratório de Business Intelligence construído para ser explorado, reproduzido e reutilizado.**
 
