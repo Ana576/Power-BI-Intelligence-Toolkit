@@ -22,7 +22,7 @@ Selecione uma etapa para acessar o conteúdo, os códigos e as instruções. Voc
 
 **Cenário:** uma empresa fictícia precisa entender a evolução de suas vendas de janeiro a fevereiro de 2025 e de 2026.
 
-![Painel demonstrativo: faturamento R$ 5.100, lucro bruto R$ 2.000, margem 39,22%, crescimento de 21,74% no período comparável.](./assets/toolkit/decision-dashboard.svg)
+[![Dashboard executivo funcional no Power BI](./assets/toolkit/dashboard-powerbi.jpeg)](https://app.powerbi.com/view?r=eyJrIjoiNWNjNzE0YmUtMDQyMy00YzBhLTgyMzAtY2I1ODBkNjU2YTk2IiwidCI6Ijk0YjVlZDk2LTA3NWItNDkxYi1iYTYyLWVjODMyMTQzY2Y0MiJ9)
 
 [**Acessar o relatório interativo →**](https://app.powerbi.com/view?r=eyJrIjoiNWNjNzE0YmUtMDQyMy00YzBhLTgyMzAtY2I1ODBkNjU2YTk2IiwidCI6Ijk0YjVlZDk2LTA3NWItNDkxYi1iYTYyLWVjODMyMTQzY2Y0MiJ9)
 
@@ -30,7 +30,7 @@ Selecione uma etapa para acessar o conteúdo, os códigos e as instruções. Voc
 
 > [!NOTE]
 > Laboratório executado no Power BI Desktop, com dados sintéticos.
-> As medidas comerciais e temporais foram conferidas com os resultados de referência da base CSV. A ilustração acima é estática; a versão funcional está disponível no link do relatório interativo.
+> As medidas comerciais e temporais foram conferidas com os resultados de referência da base CSV. A captura acima representa o relatório desenvolvido no Power BI. Clique na imagem para explorar sua versão interativa.
 
 ## Validação técnica
 
