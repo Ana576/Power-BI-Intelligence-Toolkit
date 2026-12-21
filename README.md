@@ -1,60 +1,60 @@
-
 # Power BI Intelligence Toolkit
 
-**Business Intelligence · Data Analytics · Data Engineering**
+![Power BI Intelligence Toolkit — Ana Rodrigues. Demonstração de indicadores de vendas de 2025 e 2026.](./toolkit-hero.svg)
 
-Biblioteca técnica de soluções reutilizáveis para profissionais de dados, desenvolvida por Ana Vitória Rodrigues — Microsoft Certified PL-300.
+**Uma biblioteca prática para transformar dados em inteligência de decisão.**
 
-## Biblioteca de recursos
+Desenvolvida por Ana Vitória Rodrigues, Microsoft Certified: Power BI Data Analyst Associate (PL-300). O projeto reúne soluções reutilizáveis de Business Intelligence, análise de dados e engenharia de dados, com exemplos reproduzíveis e documentação em português.
 
-| Módulo | Conteúdo |
+## Explore o toolkit
+
+| Módulo | Recursos |
 |---|---|
-| [DAX Comercial](./dax/indicadores-comerciais.md) | Faturamento, lucro, margem e ticket médio |
-| [Inteligência Temporal](./dax/inteligencia-temporal.md) | YTD, MTD, YoY e médias móveis |
-| [Power Query](./power-query/base-vendas-demo.pq) | Base demonstrativa reproduzível |
+| [**DAX Comercial**](./dax/indicadores-comerciais.md) | Faturamento, custos, lucro, margem, pedidos e ticket médio |
+| [**Inteligência Temporal**](./dax/inteligencia-temporal.md) | Calendário, YTD, MTD, YoY, janela móvel e média móvel |
+| [**Power Query — base demonstrativa**](./power-query/base-vendas-demo.pq) | Dados sintéticos em linguagem M para reproduzir os exemplos |
 
-## Como utilizar
+## Reproduza a análise
 
-1. Abra o Power BI Desktop.
-2. Crie uma consulta em branco no Power Query.
-3. Insira o código da base demonstrativa no Editor Avançado.
-4. Nomeie a consulta como Vendas.
-5. Crie as medidas DAX comerciais.
-6. Configure a tabela calendário e as medidas temporais.
+1. Abra o Power BI Desktop e crie uma consulta em branco no Power Query.
+2. Insira o [código M da base demonstrativa](./power-query/base-vendas-demo.pq) no Editor Avançado e nomeie a consulta `Vendas`.
+3. Crie as [medidas comerciais](./dax/indicadores-comerciais.md).
+4. Crie a tabela calendário, marque-a como tabela de datas e relacione `Calendario[Date]` a `Vendas[Data_Venda]`.
+5. Implemente as [medidas temporais](./dax/inteligencia-temporal.md) e compare os resultados com os valores esperados abaixo.
+
+> [!NOTE]
+> Os dados são fictícios. As medidas foram documentadas e os resultados esperados foram calculados a partir da base; a validação no Power BI Desktop ainda está pendente. Não há dados empresariais ou pessoais neste exemplo.
 
 ## Resultados esperados
 
-| Indicador | Valor |
+| Indicador | Resultado |
 |---|---:|
-| Faturamento | R$ 5.100 |
+| Faturamento total | R$ 5.100 |
 | Custo total | R$ 3.100 |
 | Lucro bruto | R$ 2.000 |
+| Margem bruta | 39,22% |
+| Pedidos distintos | 6 |
 | Ticket médio | R$ 850 |
-| Crescimento anual | 21,74% |
+| Faturamento de 2025 | R$ 2.300 |
+| Faturamento de 2026 | R$ 2.800 |
+| Crescimento anual (2026 vs. 2025) | 21,74% |
 
-Dados fictícios, destinados a demonstração. Resultados calculados, aguardando validação no Power BI Desktop.
+## Em desenvolvimento
 
-## Roadmap
-
-- [x] Indicadores comerciais em DAX
-- [x] Inteligência temporal
+- [x] DAX comercial e inteligência temporal
 - [x] Base demonstrativa em Power Query
-- [ ] Engenharia e transformação de dados
-- [ ] Integração de APIs
-- [ ] Biblioteca Deneb / Vega-Lite
+- [ ] Validação no Power BI Desktop
+- [ ] Engenharia de dados e integração de APIs
 - [ ] Modelagem dimensional
-- [ ] Validação e exemplos de dashboards
+- [ ] Biblioteca Deneb / Vega-Lite
+- [ ] Exemplos de dashboards executivos
 
-## Autora
+## Sobre a autora
 
-**Ana Vitória Rodrigues**
+**Ana Vitória Rodrigues** · Business Intelligence & Decision Intelligence · Salvador, Bahia, Brasil
 
-Business Intelligence & Decision Intelligence  
-Microsoft Certified — Power BI Data Analyst Associate (PL-300)
+Microsoft Certified: Power BI Data Analyst Associate (PL-300).
 
-[LinkedIn](https://www.linkedin.com/in/anarodriguespbi/) |
-[GitHub](https://github.com/Ana576)
+[LinkedIn](https://www.linkedin.com/in/anarodriguespbi/) · [GitHub](https://github.com/Ana576)
 
----
-
-Se este projeto foi útil para você, considere deixar uma estrela.
+Se o toolkit ajudou no seu trabalho, considere deixar uma estrela no repositório. Sugestões e relatos de erros são bem-vindos nas Issues.

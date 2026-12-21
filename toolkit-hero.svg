@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="625" viewBox="0 0 1000 625" preserveAspectRatio="xMidYMid meet" role="img" aria-labelledby="title desc">
+  <title id="title">Power BI Intelligence Toolkit — Ana Rodrigues</title>
+  <desc id="desc">Identidade visual de um laboratório de BI com indicadores calculados da base fictícia: faturamento de R$ 5.100, lucro bruto de R$ 2.000, margem de 39,22% e crescimento de 21,74% de 2025 para 2026. Vendas de janeiro e fevereiro comparadas entre os dois anos.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#111327"/><stop offset=".56" stop-color="#090F1A"/><stop offset="1" stop-color="#081D24"/></linearGradient>
+    <linearGradient id="outline" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#8072D8"/><stop offset=".5" stop-color="#233349"/><stop offset="1" stop-color="#218D98"/></linearGradient>
+    <linearGradient id="titleFill"><stop stop-color="#FFF0BA"/><stop offset=".45" stop-color="#F5CE68"/><stop offset="1" stop-color="#55DDE4"/></linearGradient>
+    <linearGradient id="dataBar" x1="0" y1="1" x2="0" y2="0"><stop stop-color="#237D89"/><stop offset="1" stop-color="#53DADE"/></linearGradient>
+    <radialGradient id="light"><stop stop-color="#6548C9" stop-opacity=".18"/><stop offset="1" stop-color="#6548C9" stop-opacity="0"/></radialGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#C6D5FF" stroke-opacity=".034"/></pattern>
+    <clipPath id="canvas"><rect x="1" y="1" width="998" height="623" rx="24"/></clipPath>
+  </defs>
+  <g clip-path="url(#canvas)" font-family="Arial, Helvetica, sans-serif">
+    <rect width="1000" height="625" fill="url(#bg)"/>
+    <rect width="1000" height="625" fill="url(#grid)"/>
+    <ellipse cx="180" cy="34" rx="510" ry="290" fill="url(#light)"/>
+    <rect x="0" y="0" width="1000" height="5" fill="url(#titleFill)"/>
+    <!-- Identidade autoral -->
+    <g transform="translate(31 26)">
+      <rect width="38" height="38" rx="9" fill="#101B2B" stroke="#526179"/>
+      <path d="M9 29L19 8L29 29M13 21H25" fill="none" stroke="#F5CE68" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+      <circle cx="31" cy="8" r="3" fill="#55DDE4"/>
+      <text x="51" y="15" font-size="14" font-weight="700" fill="#E5EAF4" letter-spacing="1.3">ANA RODRIGUES</text>
+      <text x="51" y="31" font-family="Consolas, Menlo, monospace" font-size="11" fill="#9AAAC0" letter-spacing="1.5">DATA LAB / SALVADOR, BR</text>
+    </g>
+    <g transform="translate(773 32)">
+      <rect width="194" height="26" rx="13" fill="#132834" stroke="#27636D"/>
+      <circle cx="14" cy="13" r="4" fill="#5EE5CB"><animate attributeName="opacity" values="1;.35;1" dur="3.2s" repeatCount="indefinite"/></circle>
+      <text x="26" y="17" fill="#A4F3E4" font-family="Consolas, Menlo, monospace" font-size="11" font-weight="700" letter-spacing=".5">PÚBLICO / EM EVOLUÇÃO</text>
+    </g>
+    <path d="M32 78H968" stroke="#28384D"/>
+    <!-- Título -->
+    <text x="34" y="109" font-family="Consolas, Menlo, monospace" fill="#9FBBCE" font-size="13" letter-spacing="2">BUSINESS INTELLIGENCE / ANALYTICS</text>
+    <text x="31" y="164" fill="#F5F7FC" font-size="57" font-weight="700" letter-spacing="-2.4">Power BI</text>
+    <text x="30" y="215" fill="url(#titleFill)" font-size="47" font-weight="700" letter-spacing="-1.8">Intelligence Toolkit</text>
+    <text x="34" y="245" fill="#C7D3E5" font-size="17">Da transformação dos dados à decisão.</text>
+    <!-- Fluxo visual: três recursos reais -->
+    <g transform="translate(680 96)">
+      <rect x="0" y="0" width="288" height="150" rx="14" fill="#0A1422" stroke="#3A4A61"/>
+      <text x="16" y="23" fill="#A9BACF" font-family="Consolas, Menlo, monospace" font-size="11" letter-spacing="1.1">03 RECURSOS PUBLICADOS</text>
+      <path d="M29 47V128" stroke="#406472" stroke-width="1.5" stroke-dasharray="3 4"/>
+      <g fill="#111F30" stroke="#315267"><rect x="16" y="37" width="256" height="30" rx="6"/><rect x="16" y="75" width="256" height="30" rx="6"/><rect x="16" y="113" width="256" height="26" rx="6"/></g>
+      <g fill="#55DDE4"><circle cx="29" cy="52" r="4"/><circle cx="29" cy="90" r="4"/><circle cx="29" cy="126" r="4"/></g>
+      <g font-size="13" fill="#E2EDF7" font-weight="700"><text x="43" y="56">Power Query</text><text x="43" y="94">DAX Comercial</text><text x="43" y="130">Inteligência Temporal</text></g>
+      <g font-size="10" fill="#8DA8B9" font-family="Consolas, Menlo, monospace" text-anchor="end"><text x="260" y="56">M</text><text x="260" y="94">DAX</text><text x="260" y="130">DAX</text></g>
+    </g>
+    <!-- Demonstração dos dados -->
+    <text x="34" y="282" font-family="Consolas, Menlo, monospace" font-size="12" fill="#6AE0DE" letter-spacing="1.6">DEMO / COMMERCIAL ANALYTICS</text>
+    <text x="968" y="282" text-anchor="end" font-size="12" fill="#AAB8CE">Base fictícia · 2025–2026</text>
+    <!-- Gráfico comparativo -->
+    <rect x="32" y="297" width="556" height="266" rx="14" fill="#0C1524" stroke="#334359"/>
+    <text x="52" y="325" font-size="19" font-weight="700" fill="#F1F5FA">Faturamento mensal</text>
+    <g font-size="12" fill="#C8D3E1"><rect x="422" y="316" width="9" height="9" rx="2" fill="#C1A0F3"/><text x="436" y="325">2025</text><rect x="487" y="316" width="9" height="9" rx="2" fill="#53DADE"/><text x="501" y="325">2026</text></g>
+    <!-- Escala: R$ 0–2.000, 0,07px por real; alturas 105/126/56/70 -->
+    <g stroke="#26364A"><path d="M99 365H561M99 435H561M99 505H561"/><path d="M99 365V505" stroke="#3A485B"/></g>
+    <g fill="#9FADC0" font-size="12" text-anchor="end"><text x="91" y="369">2.000</text><text x="91" y="439">1.000</text><text x="91" y="509">0</text></g>
+    <g stroke-width="0"><rect x="154" y="400" width="57" height="105" rx="5" fill="#B899F0"/><rect x="224" y="379" width="57" height="126" rx="5" fill="url(#dataBar)"/><rect x="375" y="449" width="57" height="56" rx="5" fill="#B899F0"/><rect x="445" y="435" width="57" height="70" rx="5" fill="url(#dataBar)"/></g>
+    <g font-size="15" fill="#F3F7FD" font-weight="700" text-anchor="middle"><text x="182.5" y="391">1.500</text><text x="252.5" y="370">1.800</text><text x="403.5" y="440">800</text><text x="473.5" y="426">1.000</text></g>
+    <g font-size="13" font-weight="700" fill="#B8C7D9" text-anchor="middle"><text x="217" y="529">JAN</text><text x="438" y="529">FEV</text></g>
+    <text x="52" y="549" font-size="11" fill="#9AAABD">Valores em R$ · únicos meses com registros na base demonstrativa</text>
+    <!-- KPIs reais, calculados sobre base sintética -->
+    <g transform="translate(603 297)">
+      <rect width="365" height="126" rx="14" fill="#101C2A" stroke="#35516A"/>
+      <rect x="0" y="13" width="3" height="100" rx="1.5" fill="#F5CE68"/>
+      <text x="18" y="27" fill="#B1C1D4" font-size="13" font-weight="700" letter-spacing=".6">FATURAMENTO TOTAL</text>
+      <text x="16" y="75" fill="#FFF0C4" font-size="42" font-weight="700" letter-spacing="-1.5">R$ 5.100</text>
+      <text x="18" y="105" font-size="13" fill="#B7C7D7">2025–2026</text>
+      <path d="M255 43V106" stroke="#35516A"/>
+      <text x="309" y="75" text-anchor="middle" font-size="32" font-weight="700" fill="#55DDE4">6</text>
+      <text x="309" y="99" text-anchor="middle" font-size="12" fill="#B7C7D7">pedidos</text>
+    </g>
+    <g transform="translate(603 434)">
+      <rect width="177" height="129" rx="13" fill="#101A27" stroke="#344559"/>
+      <text x="14" y="25" font-size="12" font-weight="700" fill="#B9C7D9">LUCRO BRUTO</text>
+      <text x="13" y="61" font-size="26" font-weight="700" fill="#E1F7F0">R$ 2.000</text>
+      <path d="M14 77H163" stroke="#344559"/>
+      <text x="14" y="101" font-size="14" fill="#7CE0BC" font-weight="700">39,22% margem</text>
+      <text x="14" y="117" font-size="11" fill="#9EABC0">do faturamento</text>
+    </g>
+    <g transform="translate(791 434)">
+      <rect width="177" height="129" rx="13" fill="#102126" stroke="#356059"/>
+      <text x="14" y="25" font-size="12" font-weight="700" fill="#B8D9D0">CRESCIMENTO YoY</text>
+      <text x="13" y="61" font-size="29" font-weight="700" fill="#72E8BA" letter-spacing="-1">+21,74%</text>
+      <path d="M14 77H163" stroke="#355650"/>
+      <text x="14" y="101" font-size="13" fill="#C2DBD7" font-weight="700">2026 × 2025</text>
+      <text x="14" y="117" font-size="11" fill="#A3BDB9">variação de receita</text>
+    </g>
+    <path d="M32 581H968" stroke="#293B4D"/>
+    <text x="34" y="603" fill="#B0BED0" font-size="12">Valores de demonstração calculados · validação no Power BI pendente</text>
+    <text x="968" y="603" text-anchor="end" fill="#F5D47E" font-family="Consolas, Menlo, monospace" font-size="12" font-weight="700">MICROSOFT PL-300</text>
+  </g>
+  <rect x="1" y="1" width="998" height="623" rx="24" fill="none" stroke="url(#outline)" stroke-width="2"/>
+</svg>
