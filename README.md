@@ -1,35 +1,57 @@
-# Laboratório reproduzível
+![ANA RODRIGUES / DATA LAB — Power BI Intelligence Toolkit. Da origem dos dados à decisão.](./assets/toolkit/hero.svg)
 
-[← Início do Toolkit](../README.md)
+[![Explore o laboratório](https://img.shields.io/badge/EXPLORAR_LABORATORIO-Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)](https://app.powerbi.com/view?r=eyJrIjoiNWNjNzE0YmUtMDQyMy00YzBhLTgyMzAtY2I1ODBkNjU2YTk2IiwidCI6Ijk0YjVlZDk2LTA3NWItNDkxYi1iYTYyLWVjODMyMTQzY2Y0MiJ9)
 
-Este caso independente permite seguir uma jornada de BI completa sem conexão a banco de dados, sem credenciais e sem dados reais. Os códigos estão em arquivos de texto para copiar e colar no Power BI Desktop.
+**Um laboratório de Business Intelligence construído para ser explorado, reproduzido e reutilizado.**
 
-[**Explorar o relatório interativo**](https://app.powerbi.com/view?r=eyJrIjoiNWNjNzE0YmUtMDQyMy00YzBhLTgyMzAtY2I1ODBkNjU2YTk2IiwidCI6Ijk0YjVlZDk2LTA3NWItNDkxYi1iYTYyLWVjODMyMTQzY2Y0MiJ9)
+Ana Vitória Rodrigues · Microsoft Certified: Power BI Data Analyst Associate (PL-300) · Salvador, Bahia.
 
-## Percurso
+## Explore a jornada
 
-1. [Engenharia de dados](01-data-engineering.md) — importar, limpar e validar.
-2. [Modelo semântico](02-semantic-model.md) — dimensões, calendário, relacionamentos.
-3. [Inteligência DAX](03-dax-intelligence.md) — indicadores comerciais e comparação temporal.
-4. [Inteligência de decisão](04-decision-intelligence.md) — montar e interpretar o painel.
+Selecione uma etapa para acessar o conteúdo, os códigos e as instruções. Você pode seguir a sequência ou ir diretamente ao módulo de seu interesse.
 
-## O que você precisa
+[![01 — Data Engineering](./assets/toolkit/01-engineering.svg)](./lab/01-data-engineering.md)
 
-- Power BI Desktop.
-- Nada externo: as fontes M são tabelas embutidas, espelhadas no CSV de referência.
-- Opcional: Python 3 (biblioteca padrão) para conferir a base e os resultados numéricos.
+[![02 — Semantic Model](./assets/toolkit/02-model.svg)](./lab/02-semantic-model.md)
 
-Crie um arquivo de relatório novo, siga os quatro módulos e compare os resultados com os [registros de validação](validacao.md). Para uma cópia do relatório, consulte os arquivos disponibilizados nas [releases do projeto](https://github.com/Ana576/Power-BI-Intelligence-Toolkit/releases).
+[![03 — DAX Intelligence](./assets/toolkit/03-dax.svg)](./lab/03-dax-intelligence.md)
 
-### Conferência sem Power BI
+[![04 — Decision Intelligence](./assets/toolkit/04-decision.svg)](./lab/04-decision-intelligence.md)
 
-No terminal, a partir da raiz do repositório:
+## Experimente o laboratório
 
-```bash
-python lab/validar_demo.py
-```
+**Cenário:** uma empresa fictícia precisa entender a evolução de suas vendas de janeiro a fevereiro de 2025 e de 2026.
 
-O script remove a duplicata exata, normaliza campos textuais, verifica a identidade da linha e calcula os totais e comparativos. Ele não executa a linguagem M nem DAX. A validação no Power BI Desktop foi realizada separadamente, com a consulta DAX dos indicadores comerciais e a matriz de comparação temporal.
+[![Dashboard executivo funcional no Power BI](./assets/toolkit/WhatsApp%20Image%202026-12-21%20at%2017.32.01.jpeg)](https://app.powerbi.com/view?r=eyJrIjoiNWNjNzE0YmUtMDQyMy00YzBhLTgyMzAtY2I1ODBkNjU2YTk2IiwidCI6Ijk0YjVlZDk2LTA3NWItNDkxYi1iYTYyLWVjODMyMTQzY2Y0MiJ9)
+
+[**Acessar o relatório interativo →**](https://app.powerbi.com/view?r=eyJrIjoiNWNjNzE0YmUtMDQyMy00YzBhLTgyMzAtY2I1ODBkNjU2YTk2IiwidCI6Ijk0YjVlZDk2LTA3NWItNDkxYi1iYTYyLWVjODMyMTQzY2Y0MiJ9)
+
+[Reproduzir no Power BI](./lab/README.md) · [Base sintética](./lab/dados/vendas-brutas.csv) · [Registro de validação técnica](./lab/validacao.md)
 
 > [!NOTE]
-> Todos os registros são fictícios. São seis pedidos únicos em quatro meses observados (jan/fev de 2025 e jan/fev de 2026). Os outros meses não contêm transações na fixture; isso não é evidência de desempenho anual real.
+> Laboratório executado no Power BI Desktop com dados sintéticos. As medidas comerciais e temporais foram conferidas com os resultados de referência da base CSV.
+
+## Validação técnica
+
+- [x] Transformação de dados em Power Query
+- [x] Remoção de duplicatas
+- [x] Modelagem dimensional
+- [x] Execução das medidas DAX
+- [x] Conferência dos indicadores comerciais
+- [x] Validação da inteligência temporal
+- [x] Construção do dashboard funcional
+- [x] Publicação do relatório no Power BI
+
+A validação corresponde ao cenário demonstrativo com seis pedidos válidos. Testes de escala, performance e governança fazem parte das próximas evoluções do projeto.
+
+## Sobre a biblioteca
+
+O laboratório em `lab/` é um exercício autônomo. As bibliotecas de medidas DAX e consultas Power Query também estão disponíveis nas respectivas pastas do repositório.
+
+## Sobre o projeto
+
+Tecnologia e inteligência aplicadas à tomada de decisão: a proposta é compartilhar padrões de transformação, modelagem dimensional, DAX e storytelling com dados, com rastreabilidade dos cálculos e exemplos reproduzíveis.
+
+**Sugestões, correções e novas ideias?** Use a aba Issues deste repositório. Se o conteúdo for útil para o seu trabalho, considere deixar uma estrela.
+
+[Ana Rodrigues no GitHub](https://github.com/Ana576) · [LinkedIn](https://www.linkedin.com/in/anarodriguespbi/)
